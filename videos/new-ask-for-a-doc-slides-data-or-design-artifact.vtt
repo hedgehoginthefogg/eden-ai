@@ -1,0 +1,112 @@
+WEBVTT
+
+1
+00:00:00.444 --> 00:00:05.488
+New: Ask Claude for a Doc, Slides,
+Data or Design Artifact.
+
+2
+00:00:08.244 --> 00:00:11.366
+Claude can now make Docs, Slides
+and Design Artifacts
+
+3
+00:00:11.406 --> 00:00:13.089
+that you can edit yourself.
+
+4
+00:00:13.483 --> 00:00:15.954
+Click into a text field to rewrite it
+
+5
+00:00:15.994 --> 00:00:18.387
+or move something around in the Design.
+
+6
+00:00:19.164 --> 00:00:21.696
+You can still ask Claude to make edits
+in the chat,
+
+7
+00:00:21.736 --> 00:00:24.743
+or by adding a comment bubble
+on a specific section.
+
+8
+00:00:27.099 --> 00:00:30.748
+Editing directly is often quicker
+than describing a small fix,
+
+9
+00:00:30.788 --> 00:00:32.552
+and it helps you keep your own voice.
+
+10
+00:00:34.700 --> 00:00:38.088
+To share outside of Claude,
+choose Share, then Export:
+
+11
+00:00:38.316 --> 00:00:43.516
+Docs as Word or PDF, Slides as
+PowerPoint, PDF or HTML,
+
+12
+00:00:43.556 --> 00:00:46.993
+and Designs as PDF, PNG or HTML.
+
+13
+00:00:48.289 --> 00:00:52.415
+Also new are Data Artifacts, which are
+dashboards built from a source
+
+14
+00:00:52.455 --> 00:00:56.453
+such as a spreadsheet, and each value
+shows the query that produced it,
+
+15
+00:00:56.493 --> 00:00:58.207
+so you can check it's accurate.
+
+16
+00:00:59.446 --> 00:01:03.036
+The LSE version of Claude can't
+currently connect to live data,
+
+17
+00:01:03.076 --> 00:01:06.757
+so to update a Data Artifact,
+you need to edit the spreadsheet,
+
+18
+00:01:06.797 --> 00:01:09.984
+upload it again, and ask
+to update the Artifact.
+
+19
+00:01:10.212 --> 00:01:13.223
+Data Artifacts can only be shared
+as a Claude link.
+
+20
+00:01:13.641 --> 00:01:14.660
+Try this.
+
+21
+00:01:14.977 --> 00:01:18.077
+Ask for a Slides Artifact for a lesson
+plan you've written,
+
+22
+00:01:18.117 --> 00:01:20.715
+or a Design Artifact
+for a workshop poster
+
+23
+00:01:20.755 --> 00:01:22.701
+based on an outline you upload.
+
+24
+00:01:22.986 --> 00:01:24.714
+Both prompts are in the post.
