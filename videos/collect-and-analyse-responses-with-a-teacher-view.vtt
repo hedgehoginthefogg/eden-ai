@@ -1,0 +1,168 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.222
+Collect and analyse responses
+with a teacher view.
+
+2
+00:00:03.838 --> 00:00:06.557
+Artifacts can now save data
+between visits.
+
+3
+00:00:06.682 --> 00:00:08.493
+This means you can, for example,
+
+4
+00:00:08.533 --> 00:00:11.150
+create a quiz that stores
+student submissions
+
+5
+00:00:11.226 --> 00:00:13.581
+or a role-play that stores
+their chat logs.
+
+6
+00:00:14.292 --> 00:00:18.454
+Another new feature lets you set different
+access levels when you share a link.
+
+7
+00:00:18.676 --> 00:00:21.709
+You can create a general link,
+at “Contributor” level
+
+8
+00:00:21.749 --> 00:00:23.681
+so students can submit answers
+
+9
+00:00:23.760 --> 00:00:28.088
+and add other educators directly
+via email at “Editor” level.
+
+10
+00:00:28.576 --> 00:00:33.064
+By combining these new features,
+data storage, and access levels,
+
+11
+00:00:33.117 --> 00:00:34.970
+you can create a teacher view.
+
+12
+00:00:35.213 --> 00:00:39.135
+When making an Artifact,
+tell Claude to store student submissions
+
+13
+00:00:39.175 --> 00:00:43.815
+and show them in a section that’s only
+visible to people with Editor access.
+
+14
+00:00:43.855 --> 00:00:47.088
+You can go further and also instruct it
+to include a feature
+
+15
+00:00:47.128 --> 00:00:51.443
+where it analyses submissions to identify
+patterns across the cohort.
+
+16
+00:00:51.483 --> 00:00:54.056
+Here’s a practical example
+of how this can work.
+
+17
+00:00:54.565 --> 00:00:58.815
+First, you can make an Artifact in which
+students complete short answer questions.
+
+18
+00:00:59.020 --> 00:01:01.284
+Provide Claude with model answers
+you’ve written
+
+19
+00:01:01.324 --> 00:01:04.825
+that it can use as the basis
+for immediate low-stakes feedback.
+
+20
+00:01:05.063 --> 00:01:07.546
+This works best when there are
+correct answers
+
+21
+00:01:07.586 --> 00:01:11.168
+rather than for tasks that need
+interpretive judgement or creativity.
+
+22
+00:01:11.864 --> 00:01:14.153
+Second, tell it to add a teacher view
+
+23
+00:01:14.193 --> 00:01:17.584
+that will let you use Claude within
+the Artifact to analyse submissions
+
+24
+00:01:17.624 --> 00:01:20.689
+and identify where people are showing
+good understanding
+
+25
+00:01:20.729 --> 00:01:22.020
+and where they’re struggling.
+
+26
+00:01:22.201 --> 00:01:25.333
+You can use these insights
+to shape the next seminar
+
+27
+00:01:25.373 --> 00:01:27.413
+or brief GTAs about what to focus on.
+
+28
+00:01:27.894 --> 00:01:28.992
+Try this prompt.
+
+29
+00:01:29.351 --> 00:01:32.294
+Tell Claude to turn your practice
+questions into an Artifact
+
+30
+00:01:32.334 --> 00:01:35.121
+that gives feedback against
+your model answers.
+
+31
+00:01:35.354 --> 00:01:38.598
+Add a teacher view that only people
+with Edit access can see,
+
+32
+00:01:38.638 --> 00:01:41.359
+and include a message to students
+telling them that their submissions
+
+33
+00:01:41.399 --> 00:01:43.423
+will be stored and used in this way.
+
+34
+00:01:44.140 --> 00:01:47.680
+Then ask Claude what you need to do
+to share it with the right access.
+
+35
+00:01:50.825 --> 00:01:52.346
+The prompt is in the post.
+
